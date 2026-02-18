@@ -1,0 +1,10 @@
+{
+	"Application": "/home/user/projects/ASSETMGRMD240500P_TA1/Application.app",
+	"Target": "Mobile Services",
+	"OtherApps": [
+		{
+			"Application": "/home/user/projects/ASSETMGRMD240500P_TA1/Application.app",
+			"Target": "Mobile Services"
+		}
+	]
+}

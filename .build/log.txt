@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/ASSETMGRMD240500P_TA1/.build/SAPAssetManager/.build/uploadBundle.zip
